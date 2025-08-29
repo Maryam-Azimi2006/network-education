@@ -1,0 +1,175 @@
+<DOCTYPE html!>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Computer Networks</title>
+  <style>
+ body  {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      background-color: #f7f7f7;
+      color: #333;
+    }
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+    }
+    h2 {
+      margin-top: 40px;
+      color: #34495e;
+    }
+    ul {
+      list-style-type: square;
+      padding-left: 20px;
+    }
+    ul li a {
+      text-decoration: none;
+      color: #2980b9;
+    }
+    ul li a:hover {
+      text-decoration: underline;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+      margin-top: 10px;
+      border-radius: 8px;
+    }
+    p {
+      margin-top: 10px;
+    }
+  
+  </style>
+</head>
+  <body>
+<h1> Computer Networks</h1>
+  <p>Since the beginning of creation, humans have communicated with each other in various ways. With the advancement of science and technology, communication methods have also evolved. Today, people communicate through phones, the Internet, and other means.
+
+Every communication system consists of three parts: the transmitter, the transmission channel, and the receiver. The transmitter creates and processes the data and delivers it to the transmission channel, which is responsible for delivering it correctly and on time to the receiver. Examples of transmitters include keyboards, controllers, mice, and more.
+
+Transmission channels, which are divided into wired and wireless, include fiber optics, copper wires, signals, and so on. Examples of receivers include screens, printers, speakers, etc.
+
+Telecommunication systems are generally divided into analog and digital systems. In analog systems, data is continuous, such as sound and voice. It is worth noting that most natural systems in the world are analog or continuous. In digital telecommunication systems, continuous data is usually converted into discrete data by a converter. Then, these discrete data are turned into digital signals. Digital systems use 0s and 1s to transmit data.
+
+Since computer networks use digital systems, this system will be examined in more detail. In the following sections, we will study the topics presented ahead.</p>
+
+  <h2>Topics:</h2>
+<ul>
+  <li><a href="#topic1"> Communication Structure</a></li>
+ <li><a href="#topic2"> Network and Network Layers </a></li> 
+  <li> <a href="#topic3">Computer Network Components </a></li>
+  <li><a href="#topic4"> Network Topology </a></li>
+  <li><a href="#topic5"> Network Device Connections </a></li>
+  <li><a href="#topic6"> Network Software </a></li>
+  <li><a href="#topic7"> Protocols </a></li>
+  <li><a href="#topic8"> Network Architecture</a></li>
+  <li><a href="#topic9"> Network Security </a></li>
+  <li> <a href="#topic10">Introduction to Network Operating Systems </a></li>
+</ul>
+<h2><a id="topic1">Communication Structure</a> </h2>
+<p><strong>1. Digital Transmission Systems</strong>
+
+Any type of equipment that deals with data is called DTE (Data Terminal Equipment).
+For example, a personal computer at home, a point-of-sale terminal in stores, or ATMs are all examples of DTE.
+
+When transmitting data over a medium or communication channel, additional devices are usually needed to match the electrical characteristics of the data with those of the channel. These devices are called DCE (Data Communication Equipment).
+For instance, when two computers are far apart and use a telephone line as the transmission medium, a modem is used to adapt the data signals to the channel. In this case, the modem acts as the DCE. Because the telephone line operates in analog form, the modem converts digital signals to analog and analog signals back to digital.
+
+Each DTE can both send and receive information, but it cannot perform both actions at the exact same time.</p>
+<p><strong>2. Data Transmission Directions</strong>
+
+Information transfer, based on the direction of data flow from one DTE to another, can be done in three ways:
+
+Simplex mode
+In this method, transmission occurs only in one direction, from the sender to the receiver.
+Examples include TV broadcast stations and home televisions.
+
+Half duplex
+In this method, each DTE can act as both a sender and a receiver, but it cannot send and receive data at the same time.
+Examples include police radios and walkie-talkies.
+
+Full duplex
+In this method, each DTE can send and receive data simultaneously, meaning at any moment it can act as both sender and receiver.
+Examples include landline and modern smartphones.</p>
+  
+<p><strong>3. Information Signals</strong>
+In the 19th century, the French mathematician Jean Fourier proved that any periodic function  with period  can be represented as a sum of several sines and cosines.
+  The decomposition of the function  into a sum of sines and cosines is called the Fourier series,
+  and the forms of sinusoidal and cosinusoidal waves are considered part of analog waves.</p>
+  <p><strong>4.Bandwidth (B.W)</strong>
+
+Each communication system has a specific bandwidth. Bandwidth refers to the amount of information that can be transmitted in a given time or the range of frequencies of analog waves
+    that can be transmitted through the communication system to the destination without any loss.
+
+Frequencies outside the bandwidth experience significant attenuation or, in other words, are not transmitted.
+Example: A system only allows frequencies from 600 Hz to 5400 Hz to pass. The bandwidth of this system is 4800 Hz
+In this system, waves with frequencies below 600 Hz and above 5400 Hz are considered outside the bandwidth and cannot pass through the system.</p>
+<p><strong>5.Noise</strong>
+Noise, or interference, consists of unwanted electrical waves that disrupt data transmission. These waves come in various forms and
+  from different sources, including impulse noise caused by lightning, or interference noise that occurs when two signal-carrying lines are close to each other. 
+  In general, the line with the stronger signal creates noise on the line with the weaker signal.
+Another type of noise is thermal noise, which exists in all electrical devices.
+The magnitude of noise relative to the data signal is measured by the Signal-to-Noise ratio (S/N),
+  where  is the power of the data signal and  is the power of the noise. It is usually expressed as , in decibels (dB).
+  The higher this ratio in a system, the less the effect of noise.
+</p>
+  <p><strong>6.Data Transmission Rate</strong>
+
+One of the important factors in a data transmission system is the data transmission rate, 
+    which is usually measured in bits per second (bps), meaning how many bits are transmitted per second over a transmission line.
+The most important factors affecting the data transmission rate are the system’s bandwidth and the amount of noise.
+The maximum data rate in a transmission line is calculated using the well-known Shannon formula.
+  </p>
+  <p><strong>7.Modem</strong>
+Connecting two computers via a cable to exchange information can be costly and time-consuming if the computers are far apart.
+    Therefore, telephone lines are used to establish communication between computers.
+Since data processing in computers is digital, but telephone lines operate based on analog signals,
+    a device is needed as an interface between the sender and receiver to convert the computers’ digital signals into analog signals compatible with the network.
+This device is called a modem, which is responsible for converting digital signals to analog and vice versa. The term comes from the words Modulation and Demodulation.
+    In other words, it is also referred to as a DCE modem, as it is used to connect a computer to a network.
+  </p>
+ <h2><a id="#topic2"> Network and Network Layers </a></h2> 
+  <p><strong>1.Concept of Network and Its History</strong>
+
+A network is a collection of computers connected to each other for the purpose of sharing information resources.
+The advantages of computer networks include reliable access to information, information sharing, and cost reduction.
+    For example, when computers in a network share each other’s data, if one computer encounters a problem, its information can
+    still be accessed by other computers in the network, such as in banking, military systems, and so on.
+In general, using a computer network allows users to exchange messages through information systems, access each other’s data and files,
+    and share hardware resources such as printers, modems, and more.
+Before the advent of computer networks, the Time Sharing method was used to share information. In this method, 
+    systems connected multiple terminals to a mainframe via communication lines.</p>
+  <p><strong>2. Reasons for Using Networks and Their Advantages</strong>
+<b>2.1. Overcoming Geographical Limitations</b>
+One reason for using a network is that multiple computers can communicate with each other without distance restrictions, allowing them to share resources and information.
+<b>2.2. Cost Reduction Through Sharing Hardware Resources</b>
+<b>2.3. Time Saving</b>
+In the past, accessing information required methods like note-taking, conversation, and so on, which took a lot of time. 
+ Today, sharing information through a network saves time.
+<b>2.4. Data Exchange Across Different Operating Systems</b>
+In a network, data can be exchanged between different operating systems based on common protocols.
+<b>2.5. Easy Management and Access, and Creating Workgroups for Network Users</b>
+<b>2.6. Information Security Protecting information using proper security systems.</b>
+  </p>
+  
+  <h2> <a id="#topic3">Computer Network Components </a></h2>
+  <h2><a id="#topic4"> Network Topology </a></h2>
+  <h2><a id="#topic5"> Network Device Connections </a></h2>
+  <h2><a id="#topic6"> Network Software </a></h2>
+  <h2><a id="#topic7"> Protocols </a></h2>
+  <h2><a id="#topic8"> Network Architecture</a></h2>
+  <h2><a id="#topic9"> Network Security </a></h2>
+  <h2> <a id="#topic10">Introduction to Network Operating Systems </a></h2>
+
+</body>
+</html>
+  
+
+
+
+
+  
